@@ -46,7 +46,19 @@
 | 期末自由專題 | 40% |
 | Unity 自學與作業 | 20% |
 
-期末專題評分規準見 [04_assessment](../04_assessment/)。
+**期末專題評分**（25 分，5 項各 5 分）
+
+| 項目 | 評分重點 |
+|---|---|
+| Planning | 系統規劃是否合理、可行（提案 3 分、定稿報告 2 分） |
+| System completeness | 系統整合是否完整並能正常運作（Arduino＋一個 VR 系統為基本 2 分，加入其他元素加分） |
+| GitHub material | GitHub 內容是否有結構、說明詳細 |
+| Presentation | 發表與問答是否能清楚介紹系統 |
+| Concept & creativity | 主題是否有創意與趣味 |
+
+另設同學票選的 Grant award 與教師、助教選出的 Technical award。
+
+期末專題回饋的問卷與訪談工具見 [2026_survey-interview](../2026_survey-interview/)。
 
 ---
 
