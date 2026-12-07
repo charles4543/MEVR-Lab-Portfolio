@@ -4,7 +4,7 @@
 
 國立陽明交通大學 電機工程學系｜授課教師：洪境晨（電控工程研究所 助理教授）
 
-> 本 Repo 整理「機電整合系統與虛擬實境實驗」的課程設計、單元教材索引、專家情境出題、評量工具與學生期末專題成果，並收錄授課教師過去於日本早稻田大學擔任 *Mechatronics Laboratory Advanced* 授課教師時的參考資料。內容會隨課程進行持續更新，各次更新見 [CHANGELOG](CHANGELOG.md)。
+> 本 Repo 整理「機電整合系統與虛擬實境實驗」2026 年首次開設的實際內容與學生成果、2027 年的課程規劃（標示與 2026 的差異與理由），以及授課教師過去於日本早稻田大學擔任 *Mechatronics Laboratory Advanced* 授課教師時的課程與學生作品。內容會隨課程進行持續更新，各次更新見 [CHANGELOG](CHANGELOG.md)。
 
 ---
 
@@ -31,12 +31,10 @@ VR 自學    Unity ──────────► VR (Meta Quest 3S) ──�
 
 | 資料夾 | 內容 | 狀態 |
 |---|---|---|
-| [01_course-design](01_course-design/) | 課程資訊、教學流程、評分方式、115-1 與 116-1 週次 | 初版 |
-| [02_unit-labs](02_unit-labs/) | Arduino、Raspberry Pi、MAX78000、Unity／VR 各單元內容與驗收方式 | 初版 |
-| [03_expert-scenarios](03_expert-scenarios/) | 116 學年度起由不同領域學者出題的情境專題：出題流程與出題單模板 | 建置中 |
-| [04_assessment](04_assessment/) | 期末專題評分規準、課程回饋問卷與訪談大綱（僅放工具，不含學生回覆） | 建置中 |
-| [05_showcase-nycu-2026](05_showcase-nycu-2026/) | 115-1 學生期末專題成果（12/17 發表後陸續加入） | 待補 |
-| [06_waseda-reference](06_waseda-reference/) | 早稻田大學 Mechatronics Laboratory Advanced 課程概要與學生作品 | 建置中 |
+| [2026_course](2026_course/) | **2026 課程（115-1，實際執行）**：課程資訊、教學流程、評分、週次、[單元教材](2026_course/unit-labs/)、[學生期末成果](2026_course/showcase/) | 課程與單元初版；成果待 12/17 發表後加入 |
+| [2027_plan](2027_plan/) | **2027 課程規劃（116-1）**：以 2026 為基礎，標示所有調整與理由；[單元教材](2027_plan/unit-labs/)、[領域學者情境出題](2027_plan/expert-scenarios/) | 規劃初版；出題內容建置中 |
+| [04_assessment](04_assessment/) | 評分規準、課程回饋問卷與訪談大綱（僅放工具，不含學生回覆） | 建置中 |
+| [waseda_showcase](waseda_showcase/) | 早稻田大學 Mechatronics Laboratory Advanced 課程概要與學生作品 | 建置中 |
 
 ## 相關 Repo
 

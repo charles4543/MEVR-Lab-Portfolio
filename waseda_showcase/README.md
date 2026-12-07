@@ -1,4 +1,4 @@
-# 06 早稻田大學 Mechatronics Laboratory Advanced
+# 早稻田大學 Mechatronics Laboratory Advanced
 
 授課教師於日本早稻田大學理工學術院擔任助理教授期間（2023–2025），主要負責英文學程 *Mechatronics Laboratory Advanced*（進階機電整合實驗）的授課。
 
