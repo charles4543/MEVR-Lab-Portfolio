@@ -20,7 +20,7 @@
 | 1 | GPIO、LED、PWM | 可變電阻調光、RGB LED 三輸入混色 |
 | 2 | 感測器與馬達、外部中斷 | 電位器控制直流馬達、超音波感測器控制伺服馬達、比較中斷與輪詢（polling） |
 | 3 | Timer 中斷、串列通訊 | 比較 Timer 中斷與 `delay()`、以 C# GUI 與 Arduino 雙向串列通訊 |
-| 4 | 無線通訊、PID 控制 | 無線模組通訊、PID 控制 |
+| 4 | 無線通訊、PID 控制 | 無線模組通訊、PID 控制；PID 平衡板為加分項目 |
 
 - **課題結構**：每個 Lab 分為 Basic Task 與 Advanced Task，先完成基礎課題再挑戰進階課題。
 - **繳交與驗收**：以 GitHub 繳交，每個課題附 `report.md` 與示範影片。
