@@ -31,8 +31,8 @@
 
 | 資料夾 | 內容 | 狀態 |
 |---|---|---|
-| [01_course-design](01_course-design/) | 課綱摘要、115／116 學年度週次規劃、單元與小專題對照 | 建置中 |
-| [02_unit-labs](02_unit-labs/) | Arduino、Raspberry Pi、MAX78000、Unity／VR 各單元摘要與教材連結 | 建置中 |
+| [01_course-design](01_course-design/) | 課程資訊、教學流程、評分方式、115-1 與 116-1 週次 | 初版 |
+| [02_unit-labs](02_unit-labs/) | Arduino、Raspberry Pi、MAX78000、Unity／VR 各單元內容與驗收方式 | 初版 |
 | [03_expert-scenarios](03_expert-scenarios/) | 116 學年度起由不同領域學者出題的情境專題：出題流程與出題單模板 | 建置中 |
 | [04_assessment](04_assessment/) | 期末專題評分規準、課程回饋問卷與訪談大綱（僅放工具，不含學生回覆） | 建置中 |
 | [05_showcase-nycu-2026](05_showcase-nycu-2026/) | 115-1 學生期末專題成果（12/17 發表後陸續加入） | 待補 |
