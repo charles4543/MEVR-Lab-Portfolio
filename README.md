@@ -34,7 +34,7 @@ VR 自學    Unity ──────────► VR (Meta Quest 3S) ──�
 | [2026_course](2026_course/) | **2026 課程（115-1，實際執行）**：課程資訊、教學流程、評分、週次、[單元教材](2026_course/unit-labs/)、[學生期末成果](2026_course/showcase/) | 課程（含期末專題評分）與單元初版；成果待 12/17 發表後加入 |
 | [2027_plan](2027_plan/) | **2027 課程規劃（116-1）**：以 2026 為基礎，標示所有調整與理由；[單元教材](2027_plan/unit-labs/)、[領域學者情境出題](2027_plan/expert-scenarios/) | 規劃初版；出題內容建置中 |
 | [2026_survey-interview](2026_survey-interview/) | 2026 期末專題回饋的問卷題目、訪談大綱與分析方式（僅放工具，不含學生回覆） | 完成 |
-| [waseda_showcase](waseda_showcase/) | 早稻田大學 Mechatronics Laboratory Advanced 課程概要與兩件學生期末作品 | 作品說明與影片連結補齊中 |
+| [waseda_showcase](waseda_showcase/) | 早稻田大學 Mechatronics Laboratory Advanced 課程概要與兩件學生期末作品 | 完成 |
 
 ## 相關 Repo
 

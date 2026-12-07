@@ -18,5 +18,5 @@
 
 | 作品 | 修課學期 | 說明 | 影片 |
 |---|---|---|---|
-| 學生 A | 2023 秋 | 待補 | [YouTube](https://www.youtube.com/watch?v=pT1KjW0tySg) |
-| 學生 B：Climate Closet | 2024 秋 | 依室外溫度建議穿搭的衣櫃系統：量測室外溫度，並依衣物的厚度、覆蓋範圍與深淺色系，建議合適的衣物層次與搭配 | 上傳中 |
+| 學生 A：包裹分類機械手臂 | 2023 秋 | 以 Arduino 製作的低成本遙控雙軸機械手臂，依包裹大小協助分類 | [YouTube](https://www.youtube.com/watch?v=pT1KjW0tySg) |
+| 學生 B：Climate Closet | 2024 秋 | 依室外溫度建議穿搭的衣櫃系統：量測室外溫度，並依衣物的厚度、覆蓋範圍與深淺色系建議合適的搭配。硬體為 Arduino、溫度感測器、伺服馬達與 LED：依感測結果以伺服馬達驅動滑軌，移動 LED 指示建議的衣物 | [YouTube](https://youtu.be/xGw4ibWGA3k) |
