@@ -18,13 +18,13 @@
 | 授課語言 | 中文 |
 | 修課人數 | 115-1：12 人，2 人一組共 6 組 |
 
-16 週課程以「實作先行」為主軸，由一條課堂主線與一條課後自學副線組成，最後以 MCU＋VR 整合的期末專題收尾：
+16 週課程以「實作先行」為主軸，MCU／MPU 課堂課題與 VR 自學課題並行，最後以 MCU＋VR 整合的期末專題收尾：
 
 ```
-課堂主線   Arduino ──► Raspberry Pi ──► ADI MAX78000 ──► 期末專題
+MCU／MPU   Arduino ──► Raspberry Pi ──► ADI MAX78000 ──► 期末專題
            (GPIO、感測器、   (Linux、OpenCV、     (Edge AI          (MCU/MPU
-            馬達、通訊、PID)  YOLO、MCU+MPU)       影像辨識)          ＋ Unity VR)
-課後副線   Unity ──────────► VR (Meta Quest 3S) ──► Arduino ⇄ VR 雙向整合
+            馬達、通訊、PID)  YOLO、MCU+MPU)       模型訓練)          ＋ Unity VR)
+VR 自學    Unity ──────────► VR (Meta Quest 3S) ──► Arduino ⇄ VR 雙向整合
 ```
 
 ## 目錄

@@ -1,6 +1,6 @@
 # 02 單元教材
 
-各單元的學習內容、驗收方式與鷹架設計。教材由授課教師與助教自行編寫；本頁只放摘要，原始投影片不公開。
+各單元的學習內容、驗收方式與鷹架設計。內容依實際上課使用的教材（授課教師與助教自行編寫）整理；本頁只放摘要，原始投影片不公開。
 
 | 單元 | 週次（115-1） | 平台 | 重點 |
 |---|---|---|---|
@@ -68,7 +68,7 @@ Requirements ──► Execution ──► Verification ──► Implementation
 
 ## Unity／VR 自學
 
-課後依 [Unity Learn](https://learn.unity.com/) 官方課程自學，每份作業另有加分挑戰（Bonus challenge）。
+課後依 [Unity Learn](https://learn.unity.com/) 官方課程自學，每份作業另有加分挑戰（Bonus challenge）。116-1 依學生回饋（自學內容前後耗時不平衡）可能微調內容與進度，核心內容不變。
 
 | 作業 | 課程內容 | 繳交方式 |
 |---|---|---|
@@ -80,4 +80,4 @@ Requirements ──► Execution ──► Verification ──► Implementation
 | VR HW2 | VR Development Mission 2：Events and Interactions（音效與觸覺回饋、互動事件、UI） | 建置到 Meta Quest 3S，向教師或助教展示 |
 | VR HW3 | **Arduino ⇄ VR 雙向整合小專題**：Arduino 感測器控制 VR 物件，VR 物件反向控制 Arduino 馬達 | 向教師或助教展示，並推送到 GitHub |
 
-VR HW3 是課堂主線（MCU）與自學副線（VR）的銜接點，也是期末 MCU＋VR 專題的前導練習。
+VR HW3 是 MCU／MPU 課堂課題與 VR 自學課題的銜接點，也是期末 MCU＋VR 專題的前導練習。
