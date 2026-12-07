@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office 暫存檔
+~$*
+
+# 大型媒體檔：影片請用外部連結
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# 原始簡報檔：請轉成 PDF 再放
+*.pptx
+*.ppt
